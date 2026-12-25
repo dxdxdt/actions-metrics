@@ -30,46 +30,46 @@ their S3 buckets are to the Github Actions runners. Some AWS and Azure regions
 are under the same roof, but then again, no official data.
 
 ## DATA
-Updated: 2026-12-25T02:01:15.491050+00:00
+Updated: 2026-12-25T08:48:14.672859+00:00
 
 | AWS Region | Avg Latency | Least |
 | - | - | - |
-| af-south-1 | 0.698 |  |
-| ap-east-1 | 0.567 |  |
-| ap-east-2 | 0.519 |  |
-| ap-northeast-1 | 0.434 |  |
-| ap-northeast-2 | 0.502 |  |
-| ap-northeast-3 | 0.440 |  |
-| ap-south-1 | 0.617 |  |
-| ap-south-2 | 0.627 |  |
-| ap-southeast-1 | 0.613 |  |
-| ap-southeast-2 | 0.562 |  |
-| ap-southeast-3 | 0.661 |  |
-| ap-southeast-4 | 0.582 |  |
-| ap-southeast-5 | 0.627 |  |
-| ap-southeast-6 | 0.638 |  |
-| ap-southeast-7 | 0.690 |  |
-| ca-central-1 | 0.118 | 18 |
-| ca-west-1 | 0.163 |  |
-| eu-central-1 | 0.347 |  |
-| eu-central-2 | 0.352 |  |
-| eu-north-1 | 0.397 |  |
-| eu-south-1 | 0.366 |  |
-| eu-south-2 | 0.361 |  |
-| eu-west-1 | 0.281 |  |
-| eu-west-2 | 0.311 |  |
-| eu-west-3 | 0.333 |  |
-| il-central-1 | 0.465 |  |
-| me-central-1 | 0.637 |  |
+| af-south-1 | 0.732 |  |
+| ap-east-1 | 0.523 |  |
+| ap-east-2 | 0.473 |  |
+| ap-northeast-1 | 0.386 |  |
+| ap-northeast-2 | 0.463 |  |
+| ap-northeast-3 | 0.399 |  |
+| ap-south-1 | 0.659 |  |
+| ap-south-2 | 0.649 |  |
+| ap-southeast-1 | 0.574 |  |
+| ap-southeast-2 | 0.507 |  |
+| ap-southeast-3 | 0.619 |  |
+| ap-southeast-4 | 0.533 |  |
+| ap-southeast-5 | 0.588 |  |
+| ap-southeast-6 | 0.629 |  |
+| ap-southeast-7 | 0.651 |  |
+| ca-central-1 | 0.167 | 18 |
+| ca-west-1 | 0.189 |  |
+| eu-central-1 | 0.379 |  |
+| eu-central-2 | 0.390 |  |
+| eu-north-1 | 0.428 |  |
+| eu-south-1 | 0.398 |  |
+| eu-south-2 | 0.391 |  |
+| eu-west-1 | 0.321 |  |
+| eu-west-2 | 0.348 |  |
+| eu-west-3 | 0.367 |  |
+| il-central-1 | 0.502 |  |
+| me-central-1 | 0.663 |  |
 | me-south-1 | 0.791 |  |
-| me-west-1 | 0.681 |  |
-| mx-central-1 | 0.185 |  |
-| sa-east-1 | 0.427 |  |
-| sa-west-1 | 0.453 |  |
-| us-east-1 | 0.088 | 5221 |
-| us-east-2 | 0.090 | 1740 |
-| us-gov-east-1 | 0.098 | 1982 |
-| us-gov-west-1 | 0.137 | 255 |
-| us-west-1 | 0.143 | 4243 |
-| us-west-2 | 0.138 | 207 |
+| me-west-1 | 0.714 |  |
+| mx-central-1 | 0.175 |  |
+| sa-east-1 | 0.465 |  |
+| sa-west-1 | 0.473 |  |
+| us-east-1 | 0.128 | 5221 |
+| us-east-2 | 0.141 | 1740 |
+| us-gov-east-1 | 0.138 | 1982 |
+| us-gov-west-1 | 0.126 | 255 |
+| us-west-1 | 0.103 | 4244 |
+| us-west-2 | 0.127 | 207 |
 
